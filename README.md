@@ -4,6 +4,7 @@
 
 
 > **Live Interactive Simulation:** https://www.tinkercad.com/things/kT43ssBma4d-3-cell-bms-prototype
+> *(Note: If the link shows "Not Found," Autodesk's standard 1–3 day public gallery review is still pending—all firmware code, schematic files, and circuit diagrams are available directly in this repository).*
 
 An embedded firmware and hardware simulation prototype of a **3-Cell Lithium-Ion Battery Management System (BMS)** built on **Arduino Uno** in **Tinkercad Circuits**. The system monitors individual cell voltages and pack temperature in real time, filters transient sensor noise using a 5-sample sliding median filter, isolates the load using hysteresis-based SPDT relay switching, and logs fault events into a rolling `struct` buffer viewable on a `16x2` I2C LCD.
 
