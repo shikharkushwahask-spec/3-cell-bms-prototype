@@ -1,6 +1,6 @@
 # 3-Cell Battery Management System (BMS) Prototype
 
-![3-Cell BMS Circuit](circuit_preview.png)
+![3-Cell BMS Circuit](3-Cell_BMS_Prototype.png)
 
 > **Live Interactive Simulation:** https://www.tinkercad.com/things/kT43ssBma4d-3-cell-bms-prototype
 
